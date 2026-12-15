@@ -1,0 +1,2502 @@
+[
+  {
+    "domain": "strategie_ziele",
+    "front": "Was bedeutet SMART bei der Zieldefinition?",
+    "back": "Spezifisch, messbar, attraktiv (akzeptiert), realistisch, terminiert. Ein Ziel nennt also Inhalt, Zielwert, Bezug und Frist."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Drei Arten von Zielbeziehungen",
+    "back": "Komplementär (fördern sich), konkurrierend (behindern sich, Zielkonflikt) und indifferent (keine Wirkung aufeinander)."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Zielhierarchie von allgemein zu konkret",
+    "back": "Vision, Mission bzw. Leitbild, strategische Ziele, taktische Ziele, operative Ziele."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Vision oder Mission: Was beschreibt den heutigen Zweck?",
+    "back": "Die Mission. Sie sagt, wofür das Unternehmen heute steht und wem es welchen Nutzen bietet. Die Vision beschreibt das langfristige Zukunftsbild."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Was ist der Unterschied zwischen Sach- und Formalzielen?",
+    "back": "Sachziele legen Leistungen und Programm fest (z. B. Sortimentserweiterung). Formalziele messen den Erfolg in Geldgrößen (z. B. Rentabilität, Liquidität)."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "SWOT: Wofür stehen die vier Buchstaben?",
+    "back": "Strengths (Stärken) und Weaknesses (Schwächen) als interne Faktoren, Opportunities (Chancen) und Threats (Risiken) als externe Faktoren."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Welche vier Perspektiven hat die klassische Balanced Scorecard?",
+    "back": "Finanzperspektive, Kundenperspektive, interne Prozessperspektive sowie Lern- und Entwicklungsperspektive."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Vier Felder der Ansoff-Matrix",
+    "back": "Marktdurchdringung, Marktentwicklung, Produktentwicklung und Diversifikation. Je neuer Produkt und Markt, desto höher das Risiko."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Marktentwicklung nach Ansoff",
+    "back": "Bestehende Produkte werden in neuen Märkten angeboten, z. B. ein deutscher Shop beliefert zusätzlich Österreich."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Die vier Kategorien der BCG-Matrix",
+    "back": "Stars, Cash Cows, Question Marks und Poor Dogs, eingeordnet nach Marktwachstum und relativem Marktanteil."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Formel für den relativen Marktanteil",
+    "back": "Eigener Marktanteil (oder Umsatz) geteilt durch den des stärksten Wettbewerbers. Werte über 1 zeigen die Marktführerschaft."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Drei generische Wettbewerbsstrategien nach Porter",
+    "back": "Kostenführerschaft, Differenzierung und Konzentration auf Schwerpunkte (Nische). Wer alle mischt, riskiert Stuck in the middle."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Die fünf Wettbewerbskräfte nach Porter",
+    "back": "Rivalität unter Wettbewerbern, Bedrohung durch neue Anbieter, Bedrohung durch Substitute, Verhandlungsmacht der Lieferanten und der Kunden."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Wofür steht PESTEL?",
+    "back": "Politische, ökonomische, soziokulturelle, technologische, ökologische und rechtliche (legal) Faktoren des Unternehmensumfelds."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Primäre und unterstützende Aktivitäten der Wertkette",
+    "back": "Primär: Eingangslogistik, Operationen, Ausgangslogistik, Marketing und Vertrieb, Kundendienst. Unterstützend: Infrastruktur, Personal, Technologie, Beschaffung."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Was ist ein OKR?",
+    "back": "Objective and Key Results: ein qualitatives, ehrgeiziges Ziel mit meist drei bis fünf messbaren Ergebnissen."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Wie berechnet man den Zielerreichungsgrad?",
+    "back": "Istwert geteilt durch Sollwert, mal 100 Prozent."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Formel Umsatzrendite",
+    "back": "Gewinn geteilt durch Umsatz mal 100 Prozent. Sie zeigt, wie viel Gewinn je 100 Euro Umsatz bleibt."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Kritische Menge bei Make-or-buy",
+    "back": "Fixkosten der Eigenfertigung geteilt durch die Differenz der variablen Stückkosten (Fremdbezug minus Eigenfertigung)."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Was besagt die Erfahrungskurve?",
+    "back": "Bei jeder Verdopplung der kumulierten Menge sinken die inflationsbereinigten Stückkosten um einen annähernd konstanten Prozentsatz."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Phasen des Produktlebenszyklus",
+    "back": "Einführung, Wachstum, Reife, Sättigung und Degeneration (Rückgang)."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Was kennzeichnet eine Blue-Ocean-Strategie?",
+    "back": "Ein neuer, noch unbesetzter Markt wird durch Innovation erschlossen, statt im umkämpften Markt (Red Ocean) zu konkurrieren."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Triple Bottom Line",
+    "back": "Erfolg wird in drei Dimensionen gemessen: Wirtschaft (Profit), Umwelt (Planet) und Soziales (People)."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "ESG ausgeschrieben",
+    "back": "Environmental, Social, Governance: Umwelt, Soziales und verantwortungsvolle Unternehmensführung."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Was prüft die Prämissenkontrolle?",
+    "back": "Ob die Annahmen, auf denen die Strategie beruht, noch zutreffen, etwa zu Marktwachstum oder Kundenverhalten."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "DuPont-Kennzahlensystem: Formel für den ROI",
+    "back": "ROI gleich Umsatzrendite mal Kapitalumschlag."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Horizontale, vertikale und laterale Diversifikation",
+    "back": "Horizontal: ähnliche Produkte derselben Branche. Vertikal: vor- oder nachgelagerte Wertschöpfungsstufe. Lateral: völlig neue Branche ohne Bezug."
+  },
+  {
+    "domain": "strategie_ziele",
+    "front": "Ziel von Benchmarking",
+    "back": "Eigene Kennzahlen und Prozesse mit denen der Besten vergleichen, um Lücken zu erkennen und Verbesserungen abzuleiten."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Marktpotenzial",
+    "back": "Die theoretisch maximale Aufnahmefähigkeit eines Marktes für ein Produkt, wenn alle möglichen Käufer erreicht würden."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Marktvolumen",
+    "back": "Der tatsächlich realisierte Absatz oder Umsatz aller Anbieter in einem Markt innerhalb eines Zeitraums."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Marktanteil: Formel",
+    "back": "Eigener Umsatz (oder Absatz) geteilt durch das Marktvolumen, meist in Prozent angegeben."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Relativer Marktanteil",
+    "back": "Eigener Marktanteil geteilt durch den Marktanteil des stärksten Wettbewerbers. Werte über 1 zeigen Marktführerschaft."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Sättigungsgrad",
+    "back": "Marktvolumen geteilt durch Marktpotenzial. Er zeigt, wie viel vom Potenzial bereits ausgeschöpft ist."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Demografische Segmentierung",
+    "back": "Einteilung nach Merkmalen wie Alter, Geschlecht, Einkommen, Beruf und Haushaltsgröße."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Psychografische Segmentierung",
+    "back": "Einteilung nach Werten, Einstellungen, Lebensstil und Motiven, zum Beispiel mit Sinus-Milieus."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Verhaltensorientierte Segmentierung",
+    "back": "Einteilung nach beobachtetem Verhalten wie Kaufhäufigkeit, Warenkorbwert, Rabattnutzung und Treue."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Persona",
+    "back": "Fiktiver, datenbasierter Typ eines Kunden, der eine Zielgruppe greifbar macht und Entscheidungen zu Content und Shop unterstützt."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Vier Anforderungen an brauchbare Segmente",
+    "back": "Messbarkeit, Erreichbarkeit, ausreichende Größe und Handlungsrelevanz, ergänzt durch zeitliche Stabilität."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Primärforschung",
+    "back": "Neue Datenerhebung für eine konkrete Fragestellung, zum Beispiel Befragung, Beobachtung oder Test."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Sekundärforschung",
+    "back": "Auswertung bereits vorhandener Daten wie Verbandsstudien, amtliche Statistiken oder interne Berichte."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Panel",
+    "back": "Wiederholte Befragung derselben Teilnehmer über einen längeren Zeitraum, um Veränderungen zu erkennen."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Rücklaufquote",
+    "back": "Anteil der ausgefüllten Fragebögen an allen versendeten, zum Beispiel 240 von 2.000 gleich 12 Prozent."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Net Promoter Score",
+    "back": "Anteil der Promotoren (9 bis 10) minus Anteil der Detraktoren (0 bis 6). Passive (7 bis 8) zählen nicht."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "SWOT-Analyse",
+    "back": "Gegenüberstellung interner Stärken und Schwächen mit externen Chancen und Risiken zur Strategieableitung."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "PESTEL",
+    "back": "Analyse der Makroumwelt: politisch, ökonomisch, sozial, technologisch, ökologisch und rechtlich."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Porters Five Forces",
+    "back": "Fünf Wettbewerbskräfte: Rivalität, neue Anbieter, Substitute sowie Verhandlungsmacht von Lieferanten und Kunden."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Ansoff-Matrix",
+    "back": "Vier Wachstumsstrategien: Marktdurchdringung, Marktentwicklung, Produktentwicklung und Diversifikation."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "BCG-Portfolio",
+    "back": "Einordnung nach relativem Marktanteil und Marktwachstum in Stars, Cash Cows, Question Marks und Poor Dogs."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Produktlebenszyklus",
+    "back": "Phasen eines Produkts: Einführung, Wachstum, Reife, Sättigung und Degeneration."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Kaufentscheidungsprozess",
+    "back": "Problemerkennung, Informationssuche, Bewertung der Alternativen, Kauf und Nachkaufphase, in der kognitive Dissonanz auftreten kann."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "ABC-Analyse der Kunden",
+    "back": "Einteilung nach Umsatzbeitrag: Wenige A-Kunden bringen oft rund 80 Prozent des Umsatzes."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "RFM-Analyse",
+    "back": "Kundenbewertung nach Recency (letzter Kauf), Frequency (Häufigkeit) und Monetary (Umsatzhöhe)."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Showrooming und ROPO",
+    "back": "Showrooming: stationär ansehen, online kaufen. ROPO: online recherchieren, stationär kaufen."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Buying Center",
+    "back": "Gruppe von Personen im B2B-Einkauf mit Rollen wie Nutzer, Beeinflusser, Entscheider, Einkäufer und Gatekeeper."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Long Tail",
+    "back": "Viele Nischenartikel mit geringem Einzelabsatz, die zusammen einen bedeutenden Umsatz ergeben."
+  },
+  {
+    "domain": "markt_zielgruppe",
+    "front": "Lookalike Audience",
+    "back": "Zielgruppe, die Bestandskunden statistisch ähnelt und für Neukundengewinnung in Werbenetzwerken genutzt wird."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Was ist Marktdurchdringung in der Ansoff-Matrix?",
+    "back": "Mehr Absatz mit bestehenden Produkten in bestehenden Märkten."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Was ist Marktentwicklung in der Ansoff-Matrix?",
+    "back": "Bestehende Produkte werden in neuen Märkten oder an neue Zielgruppen verkauft, etwa in einem neuen Land."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Was ist Produktentwicklung in der Ansoff-Matrix?",
+    "back": "Neue Produkte werden bestehenden Kunden im bestehenden Markt angeboten."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Was ist Diversifikation in der Ansoff-Matrix?",
+    "back": "Neue Produkte in neuen Märkten, die risikoreichste Wachstumsstrategie."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Was ist der Unterschied zwischen direktem und indirektem Export?",
+    "back": "Direkt verkauft der Anbieter selbst ins Ausland. Indirekt schaltet er einen inländischen Mittler ein."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Nenne vier Markteintrittsformen.",
+    "back": "Export, Lizenz, Joint Venture und eigene Tochtergesellschaft. Online kommen Marktplätze und eigene Ländershops hinzu."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Was kennzeichnet EXW?",
+    "back": "Der Verkäufer stellt die Ware nur zur Abholung bereit, der Käufer trägt fast alle Kosten und Risiken."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Was kennzeichnet DAP?",
+    "back": "Der Verkäufer liefert auf eigene Kosten und Gefahr bis zum benannten Ort. Die Einfuhrverzollung übernimmt der Käufer."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Was kennzeichnet DDP?",
+    "back": "Der Verkäufer trägt alle Kosten und Risiken bis zum Käufer, auch die Einfuhrabgaben."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Was regeln Incoterms nicht?",
+    "back": "Den Eigentumsübergang, den Kaufpreis und die Rechtsfolgen von Vertragsverletzungen."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Welche Schwelle gilt im EU-Fernverkauf an Privatkunden?",
+    "back": "10.000 Euro Gesamtlieferungen pro Jahr. Darüber gilt die Umsatzsteuer des Bestimmungslandes."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Wofür steht OSS?",
+    "back": "Für One-Stop-Shop, ein Verfahren zur zentralen Meldung und Zahlung der Umsatzsteuer aus EU-Fernverkäufen."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Wofür steht IOSS?",
+    "back": "Für Import-One-Stop-Shop, ein Verfahren für die Umsatzsteuer bei Sendungen aus Drittländern bis 150 Euro."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Was ist eine EORI-Nummer?",
+    "back": "Eine Registrierungs- und Identifikationsnummer für Wirtschaftsbeteiligte im Zollverkehr der EU."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Was ist der HS-Code?",
+    "back": "Ein weltweit einheitlicher sechsstelliger Warencode, die Basis der Zolltarifnummer."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Woraus besteht der Zollwert bei Einfuhr in die EU?",
+    "back": "Aus dem Warenwert plus Fracht und Versicherung bis zur EU-Grenze."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Worauf wird die Einfuhrumsatzsteuer erhoben?",
+    "back": "Auf Zollwert plus Zoll sowie sonstige Einfuhrabgaben."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Wozu dient eine Nutzwertanalyse bei der Länderauswahl?",
+    "back": "Sie bewertet Länder nach gewichteten Kriterien und führt zu einem Gesamtpunktwert je Land."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Wofür steht das P in PESTEL?",
+    "back": "Für politische Faktoren. Außerdem gehören Wirtschaft, Soziokulturelles, Technologie, Umwelt und Recht dazu."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Was bedeutet hohe Unsicherheitsvermeidung nach Hofstede?",
+    "back": "Menschen bevorzugen klare Regeln, Sicherheit und ausführliche Informationen."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Was ist der Unterschied zwischen Übersetzung und Lokalisierung?",
+    "back": "Übersetzung überträgt nur Sprache. Lokalisierung passt zusätzlich Maße, Währung, Bilder, Zahlarten und Recht an das Land an."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Welche Bezahlverfahren sind in welchen Ländern verbreitet?",
+    "back": "iDEAL in den Niederlanden, Bancontact in Belgien, Twint in der Schweiz, Bizum in Spanien und MB Way in Portugal."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Wie berechnet man den Marktanteil?",
+    "back": "Eigener Umsatz geteilt durch das Marktvolumen."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Was zeigt der Sättigungsgrad?",
+    "back": "Das Verhältnis von Marktvolumen zu Marktpotenzial, also wie stark der Markt schon ausgeschöpft ist."
+  },
+  {
+    "domain": "absatzmaerkte",
+    "front": "Was regelt die Geoblocking-Verordnung für Online-Shops?",
+    "back": "Kunden aus anderen EU-Ländern dürfen beim Zugang, bei Preisen und Zahlungsbedingungen nicht ohne Grund benachteiligt werden. Eine Lieferpflicht ins Ausland besteht nicht."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist Direct-to-Consumer (D2C)?",
+    "back": "Ein Hersteller verkauft direkt an Endkunden, meist über den eigenen Onlineshop, ohne Handel dazwischen."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Unterschied Multichannel und Omnichannel?",
+    "back": "Multichannel betreibt mehrere Kanäle getrennt nebeneinander. Omnichannel verzahnt alle Kanäle mit gemeinsamen Daten, Beständen und Kundenerlebnis."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist Click and Collect?",
+    "back": "Der Kunde bestellt online und holt die Ware in der Filiale ab."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist Dropshipping?",
+    "back": "Der Händler gibt Bestellungen an den Lieferanten weiter, der direkt an den Kunden liefert. Der Händler führt kein eigenes Lager."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was kennzeichnet einen Pure Player?",
+    "back": "Ein Unternehmen, das ausschließlich online verkauft und keine Ladengeschäfte betreibt."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist ein Marktplatz im E-Commerce?",
+    "back": "Eine Plattform, auf der Dritthändler Waren anbieten. Der Betreiber erhält meist eine Provision."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Wer ist Vertragspartner auf einem Marktplatz?",
+    "back": "Normalerweise der Händler, der verkauft. Der Betreiber stellt nur die Plattform bereit."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist Affiliate-Marketing?",
+    "back": "Partner bewerben Produkte und erhalten bei Erfolg eine Provision, etwa je Verkauf oder Lead."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was bedeutet Freemium?",
+    "back": "Ein Basisangebot ist kostenlos, erweiterte Funktionen sind kostenpflichtig."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist ein Abonnementmodell?",
+    "back": "Der Kunde zahlt regelmäßig und erhält wiederkehrend Ware oder Leistung, bis er kündigt."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist Upselling?",
+    "back": "Dem Kunden wird eine höherwertige oder teurere Variante des gewählten Produkts angeboten."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist Cross-Selling?",
+    "back": "Dem Kunden werden ergänzende Produkte zum gewählten Artikel empfohlen."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist Bundling?",
+    "back": "Mehrere Produkte werden zu einem Set mit gemeinsamem Preis zusammengefasst."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist Showrooming?",
+    "back": "Kunden informieren sich im Laden und kaufen anschließend woanders, meist günstiger online."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist Webrooming?",
+    "back": "Kunden recherchieren online und kaufen anschließend im Ladengeschäft."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was beschreibt der Long Tail?",
+    "back": "Viele Nischenartikel mit geringer Einzelnachfrage ergeben zusammen einen relevanten Umsatz."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist Social Commerce?",
+    "back": "Der Kauf wird direkt innerhalb sozialer Netzwerke abgeschlossen."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist Live-Shopping?",
+    "back": "Produkte werden in einer Live-Übertragung vorgestellt und sind direkt bestellbar."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist Print on Demand?",
+    "back": "Die Ware wird erst nach Bestellung individuell gefertigt, sodass kein Fertigwarenlager nötig ist."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist ein Kanalkonflikt?",
+    "back": "Mehrere Vertriebswege konkurrieren um denselben Kunden oder Umsatz, zum Beispiel Handel und Direktshop."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was bedeutet Fulfillment?",
+    "back": "Lagerung, Kommissionierung, Verpackung und Versand der Bestellung, oft durch einen Dienstleister."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist ein Hybrid-Modell im Plattformhandel?",
+    "back": "Der Betreiber verkauft selbst und lässt zusätzlich Drittanbieter auf seiner Plattform zu."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was sind Netzwerkeffekte bei Plattformen?",
+    "back": "Je mehr Anbieter und Käufer teilnehmen, desto attraktiver wird die Plattform für alle."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Wie berechnet man die erwartete Kundenlebensdauer im Abo?",
+    "back": "Als Kehrwert der Kündigungsquote, zum Beispiel 1 geteilt durch 0,02 gleich 50 Monate."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist ein Minimum Viable Product (MVP)?",
+    "back": "Eine schlanke Erstversion, mit der Annahmen früh am Markt getestet werden."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist SaaS?",
+    "back": "Software as a Service: Software wird über das Netz bereitgestellt und nutzungsabhängig bezahlt."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Was ist der Vorteil des eigenen Shops gegenüber dem Marktplatz?",
+    "back": "Kontrolle über Marke, Kundendaten und Gestaltung sowie geringere Plattformabhängigkeit."
+  },
+  {
+    "domain": "geschaeftsmodelle_kanaele",
+    "front": "Welche Kennzahl vergleicht die Kanalprofitabilität?",
+    "back": "Der Deckungsbeitrag je Kanal nach Provisionen, Versand und Retouren."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Sortimentsbreite",
+    "back": "Anzahl der Warengruppen oder Produktlinien, die ein Shop führt."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Sortimentstiefe",
+    "back": "Anzahl der Artikel oder Varianten innerhalb einer Warengruppe."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Kernsortiment",
+    "back": "Warengruppen, die das Profil prägen und den Hauptumsatz sichern."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Randsortiment",
+    "back": "Ergänzende Artikel, die das Kernsortiment abrunden und Zusatzverkäufe auslösen."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Leistungsprogramm",
+    "back": "Alle Angebote eines Unternehmens, also Waren plus Dienstleistungen wie Beratung, Montage und Garantie."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Produktdifferenzierung",
+    "back": "Angebot eines Basisprodukts in mehreren Varianten, etwa Farben oder Größen."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Produktelimination",
+    "back": "Streichen von Artikeln mit schwachem Ertrag aus dem Sortiment (Sortimentsbereinigung)."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Diversifikation",
+    "back": "Aufnahme neuer Produkte in neuen Bereichen, die vom bisherigen Sortiment abweichen."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Cross-Selling",
+    "back": "Verkauf ergänzender Artikel zu einem gewählten Produkt, zum Beispiel Tasche zum Laptop."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Up-Selling",
+    "back": "Angebot einer höherwertigen Variante desselben Produkttyps."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Category Management",
+    "back": "Steuerung einer Warengruppe als eigene Geschäftseinheit mit Blick auf Kundenbedürfnisse, Ertrag und Platzierung."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Nutzwertanalyse im Sortiment",
+    "back": "Kriterien werden gewichtet, Alternativen bewertet und die gewichteten Punkte summiert, zum Beispiel für eine neue Warengruppe."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Lagerreichweite",
+    "back": "Lagerbestand geteilt durch durchschnittlichen Absatz je Zeiteinheit."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Energielabel im Onlineangebot",
+    "back": "Bei Geräten mit EU-Energielabel muss das Label im Angebot sichtbar sein und mit dem Produktdatenblatt verknüpft werden."
+  },
+  {
+    "domain": "sortiment",
+    "front": "XYZ-Analyse",
+    "back": "Klassifiziert Artikel nach Regelmäßigkeit des Absatzes: X konstant, Y schwankend, Z unregelmäßig."
+  },
+  {
+    "domain": "sortiment",
+    "front": "ABC-Analyse im Sortiment",
+    "back": "Klassifiziert Artikel nach Umsatzbeitrag: A hoch, B mittel, C gering."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Textilkennzeichnung",
+    "back": "Textilerzeugnisse sind mit den Faserarten und ihren Prozentanteilen zu kennzeichnen, auch in Onlineangeboten vor dem Kauf."
+  },
+  {
+    "domain": "sortiment",
+    "front": "GTIN",
+    "back": "Global Trade Item Number, früher EAN. Eindeutige Artikelnummer, die Marktplätze und Preisportale verlangen."
+  },
+  {
+    "domain": "sortiment",
+    "front": "PIM-System",
+    "back": "Zentrale Software zur Pflege und Verteilung von Produkttexten, Bildern und Attributen an alle Kanäle."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Preislagenpolitik",
+    "back": "Mehrere Preislagen sprechen verschiedene Käufergruppen an und erlauben Trading-up, müssen aber zum Profil des Shops passen."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Eigenmarke (Private Label)",
+    "back": "Produkte, die ein Händler unter eigenem Namen herstellen lässt und exklusiv vertreibt."
+  },
+  {
+    "domain": "sortiment",
+    "front": "GPSR",
+    "back": "Seit dem 13.12.2024 geltende EU-Produktsicherheitsverordnung mit Pflichten zu Herstellerangaben und Sicherheitsinformationen im Angebot."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Verpackungsgesetz",
+    "back": "Verpflichtet zur Registrierung im Verpackungsregister LUCID und zur Systembeteiligung für Verkaufsverpackungen."
+  },
+  {
+    "domain": "sortiment",
+    "front": "ElektroG",
+    "back": "Regelt Registrierung, Kennzeichnung und Rücknahme von Elektro- und Elektronikgeräten."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Grundpreis",
+    "back": "Preis je Mengeneinheit, zum Beispiel je Kilogramm oder Liter, zusätzlich zum Gesamtpreis (Preisangabenverordnung)."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Sortimentsverbund",
+    "back": "Artikel, die häufig gemeinsam gekauft werden, weil sie sich ergänzen."
+  },
+  {
+    "domain": "sortiment",
+    "front": "Kannibalisierung",
+    "back": "Ein neuer Artikel nimmt Umsatz von bestehenden Artikeln des eigenen Sortiments weg."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist eine API?",
+    "back": "Eine Programmierschnittstelle, über die Systeme Daten und Funktionen austauschen."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist eine REST-API?",
+    "back": "Eine Schnittstelle, die Daten über standardisierte HTTP-Anfragen wie GET und POST austauscht."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist JSON?",
+    "back": "Ein leichtgewichtiges Textformat zum Austausch strukturierter Daten als Schlüssel-Wert-Paare."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist ein Webhook?",
+    "back": "Eine automatische Benachrichtigung, die ein System bei einem Ereignis an ein anderes sendet."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was bedeutet ERP?",
+    "back": "Enterprise Resource Planning: integrierte Planung betrieblicher Ressourcen wie Finanzen, Einkauf, Lager und Vertrieb."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Aufgabe eines Warenwirtschaftssystems?",
+    "back": "Verwaltung von Beständen, Einkauf, Aufträgen und Lieferungen."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist ein PIM?",
+    "back": "Product Information Management: zentrale Pflege und Bereitstellung von Produktdaten für alle Kanäle."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist ein OMS?",
+    "back": "Ein Order Management System steuert Bestellungen von Eingang bis Auslieferung und Retoure."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist ein PSP?",
+    "back": "Ein Payment Service Provider bündelt mehrere Zahlungsarten und wickelt Zahlungen ab."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist ein CDN?",
+    "back": "Ein Netz verteilter Server, das Inhalte nutzernah ausliefert und Ladezeiten verkürzt."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist Headless Commerce?",
+    "back": "Frontend und Backend sind getrennt und über APIs verbunden, sodass beliebige Frontends bedient werden können."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist ein CMS?",
+    "back": "Ein Content-Management-System zur Pflege von Texten, Bildern und Seiten ohne Programmierkenntnisse."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist ein Staging-System?",
+    "back": "Eine Testkopie des Shops, in der Änderungen vor dem Livegang geprüft werden."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was bedeutet Skalierbarkeit?",
+    "back": "Das System bewältigt wachsende Last ohne Leistungsverlust."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist ein Load Balancer?",
+    "back": "Er verteilt Anfragen auf mehrere Server und erhöht Geschwindigkeit und Ausfallsicherheit."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist Caching?",
+    "back": "Häufig abgerufene Inhalte werden zwischengespeichert und schneller ausgeliefert."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist TLS?",
+    "back": "Ein Verfahren zur verschlüsselten Datenübertragung, erkennbar an https."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist Zwei-Faktor-Authentifizierung?",
+    "back": "Zusätzlich zum Passwort wird ein zweiter Nachweis verlangt, etwa ein Code aus einer App."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist Single Sign-on?",
+    "back": "Eine einmalige Anmeldung ermöglicht den Zugriff auf mehrere Anwendungen."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was bedeutet Vendor-Lock-in?",
+    "back": "Eine starke Abhängigkeit vom Anbieter, die einen Wechsel erschwert."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist ein Lastenheft?",
+    "back": "Das Dokument des Auftraggebers mit den Anforderungen an Funktionen und Leistung."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist ein Pflichtenheft?",
+    "back": "Die Antwort des Auftragnehmers, die beschreibt, wie die Anforderungen umgesetzt werden."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist ein Proof of Concept?",
+    "back": "Ein Testlauf, der die technische Machbarkeit am konkreten Fall belegt."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Wofür dient GTIN/EAN?",
+    "back": "Zur eindeutigen Identifikation von Produkten über Systeme und Kanäle hinweg."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist eine Sitemap?",
+    "back": "Eine Datei, die Suchmaschinen die Seiten einer Website übersichtlich nennt."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was ist Responsive Design?",
+    "back": "Die Darstellung passt sich automatisch der Bildschirmgröße des Geräts an."
+  },
+  {
+    "domain": "technische_systeme",
+    "front": "Was leistet ein Consent-Management-System?",
+    "back": "Es holt und dokumentiert Einwilligungen für Cookies und Tracking."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Nenne die vier klassischen Instrumente des Marketing-Mix (4P).",
+    "back": "Produkt, Preis, Distribution (Place) und Kommunikation (Promotion)."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was bedeutet SEO?",
+    "back": "Suchmaschinenoptimierung: Maßnahmen, die die unbezahlte Platzierung einer Seite in den Suchergebnissen verbessern."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was bedeutet SEA?",
+    "back": "Suchmaschinenwerbung: bezahlte Anzeigen in den Suchergebnissen, meist abgerechnet pro Klick."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Formel für den CPC?",
+    "back": "Werbekosten geteilt durch die Anzahl der Klicks."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Formel für die CTR?",
+    "back": "Klicks geteilt durch Impressionen, mal 100 Prozent."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Formel für den ROAS?",
+    "back": "Werbeumsatz geteilt durch Werbekosten."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Wie hängen ROAS und ACoS zusammen?",
+    "back": "ACoS ist der Kehrwert des ROAS: Werbekosten geteilt durch Werbeumsatz."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Formel für die CAC?",
+    "back": "Marketing- und Vertriebskosten geteilt durch die Zahl der gewonnenen Neukunden."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Formel für den Marketing-ROI?",
+    "back": "(Ertrag minus Kosten) geteilt durch Kosten, mal 100 Prozent."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Wofür steht AIDA?",
+    "back": "Attention (Aufmerksamkeit), Interest (Interesse), Desire (Verlangen), Action (Handlung)."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was ist eine Penetrationsstrategie?",
+    "back": "Niedriger Einstiegspreis, um schnell Marktanteile zu gewinnen."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was ist eine Skimmingstrategie?",
+    "back": "Hoher Einstiegspreis zur Abschöpfung der Zahlungsbereitschaft früher Käufer, später wird gesenkt."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was sind Owned, Paid und Earned Media?",
+    "back": "Owned: eigene Kanäle. Paid: bezahlte Reichweite. Earned: verdiente Aufmerksamkeit durch Dritte, etwa Berichte oder Empfehlungen."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was ist Retargeting?",
+    "back": "Erneute Ansprache von Besuchern, die den Shop schon besucht haben, über Werbung auf anderen Seiten."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was ist der USP?",
+    "back": "Das Alleinstellungsmerkmal: die Eigenschaft, die ein Angebot vom Wettbewerb abhebt."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was bedeutet SMART bei Zielen?",
+    "back": "Spezifisch, messbar, akzeptiert, realistisch, terminiert."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Social Listening",
+    "back": "Systematische Auswertung öffentlicher Markenerwähnungen in sozialen Medien, um Stimmungen, Trends und Krisen früh zu erkennen."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was ist Up-Selling?",
+    "back": "Das Angebot einer höherwertigen, meist teureren Variante des gewählten Produkts."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was ist Content-Marketing?",
+    "back": "Veröffentlichung nützlicher Inhalte, um Zielgruppen anzuziehen und Vertrauen aufzubauen, statt direkt zu werben."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was ist ein Double-Opt-in?",
+    "back": "Anmeldung plus Bestätigung per Link in einer E-Mail; die Zustimmung wird protokolliert."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Wann ist Werbung per E-Mail an Bestandskunden nach UWG ohne Einwilligung möglich?",
+    "back": "Bei Werbung für eigene ähnliche Waren, wenn die Adresse aus einem Verkauf stammt, kein Widerspruch vorliegt und klar auf das Widerspruchsrecht hingewiesen wurde."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was muss ein Influencer bei bezahlter Produktwerbung tun?",
+    "back": "Den Beitrag deutlich als Werbung oder Anzeige kennzeichnen."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was ist ein Longtail-Keyword?",
+    "back": "Eine längere, spezifische Suchphrase mit geringerem Wettbewerb und oft höherer Kaufabsicht."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was beschreibt der Net Promoter Score?",
+    "back": "Die Weiterempfehlungsbereitschaft: Anteil der Promotoren (9 bis 10) minus Anteil der Kritiker (0 bis 6)."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was ist ein A/B-Test?",
+    "back": "Der gleichzeitige Test zweier Varianten bei verschiedenen Besuchern, um die wirksamere zu bestimmen."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was unterscheidet Multi-Channel von Omnichannel?",
+    "back": "Multi-Channel nutzt mehrere Kanäle nebeneinander, Omnichannel verzahnt sie zu einem durchgängigen Kundenerlebnis."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was zeigt ein Customer-Journey-Mapping?",
+    "back": "Die Phasen und Kontaktpunkte, die Kunden von der Aufmerksamkeit bis zur Bindung durchlaufen."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Guerilla-Marketing",
+    "back": "Ungewöhnliche, überraschende Aktionen mit kleinem Budget, die durch Aufmerksamkeit und Weiterverbreitung wirken."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Welche Ansoff-Strategie ist: bestehende Produkte, neuer Markt?",
+    "back": "Marktentwicklung."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Welche Ansoff-Strategie ist: neue Produkte, bestehender Markt?",
+    "back": "Produktentwicklung."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was ist Last-Click-Attribution?",
+    "back": "Der gesamte Erfolg wird dem letzten Kontakt vor dem Kauf zugeschrieben."
+  },
+  {
+    "domain": "marketing_kommunikation",
+    "front": "Was gehört zur Onpage-Optimierung?",
+    "back": "Maßnahmen auf der eigenen Seite, etwa Titel, Beschreibungen, Überschriften, Inhalte und Ladezeit."
+  },
+  {
+    "domain": "innovationsmanagement",
+    "front": "Produkt-, Prozess- und Geschäftsmodellinnovation",
+    "back": "Neues Angebot, neuer Ablauf oder neue Art der Erlöserzielung. Ein Abomodell ist eine Geschäftsmodellinnovation."
+  },
+  {
+    "domain": "innovationsmanagement",
+    "front": "Inkrementelle und radikale Innovation",
+    "back": "Inkrementell verbessert Bestehendes in kleinen Schritten, radikal schafft grundlegend Neues."
+  },
+  {
+    "domain": "innovationsmanagement",
+    "front": "Disruptive Innovation",
+    "back": "Beginnt mit einfachen, günstigen Angeboten in Nischen und verdrängt später etablierte Anbieter (Christensen)."
+  },
+  {
+    "domain": "innovationsmanagement",
+    "front": "Open Innovation",
+    "back": "Externe Partner wie Kunden, Lieferanten und Start-ups werden systematisch in den Innovationsprozess einbezogen."
+  },
+  {
+    "domain": "innovationsmanagement",
+    "front": "Phasen des Design Thinking",
+    "back": "Verstehen, Definieren, Ideen finden, Prototyp bauen, Testen. Sie beginnen beim Nutzer."
+  },
+  {
+    "domain": "innovationsmanagement",
+    "front": "Minimum Viable Product (MVP)",
+    "back": "Erste Version mit den wichtigsten Funktionen, um Annahmen mit geringem Aufwand am Markt zu testen."
+  },
+  {
+    "domain": "innovationsmanagement",
+    "front": "Build-Measure-Learn",
+    "back": "Lernzyklus des Lean Startup: bauen, messen, lernen, dann anpassen oder beenden."
+  },
+  {
+    "domain": "innovationsmanagement",
+    "front": "Stage-Gate-Prozess",
+    "back": "Innovationsprojekte laufen durch Phasen, an Gates entscheidet das Management anhand von Kriterien über Weiterführung oder Stopp."
+  },
+  {
+    "domain": "innovationsmanagement",
+    "front": "6-3-5-Methode",
+    "back": "Brainwriting: 6 Teilnehmer, je 3 Ideen, in 6 Runden (Start plus 5 Weitergaben), also bis zu 108 Ideen."
+  },
+  {
+    "domain": "innovationsmanagement",
+    "front": "SCAMPER",
+    "back": "Checkliste zur Ideenfindung: Ersetzen, Kombinieren, Anpassen, Verändern, Anders nutzen, Eliminieren, Umkehren."
+  },
+  {
+    "domain": "innovationsmanagement",
+    "front": "Morphologischer Kasten",
+    "back": "Matrix aus Merkmalen und Ausprägungen, deren Kombination neue Lösungen ergibt."
+  },
+  {
+    "domain": "innovationsmanagement",
+    "front": "Technologie-S-Kurve",
+    "back": "Die Leistung einer Technologie steigt über den Aufwand zunächst langsam, dann steil und flacht zuletzt ab. Bei sinkendem Zusatznutzen wird ein Technologiewechsel interessant."
+  },
+  {
+    "domain": "innovationsmanagement",
+    "front": "Diffusionskurve nach Rogers",
+    "back": "Innovatoren 2,5 Prozent, frühe Anwender 13,5 Prozent, frühe Mehrheit 34 Prozent, späte Mehrheit 34 Prozent, Nachzügler 16 Prozent."
+  },
+  {
+    "domain": "innovationsmanagement",
+    "front": "Schutzdauer von Schutzrechten",
+    "back": "Patent bis 20 Jahre, Gebrauchsmuster bis 10 Jahre, Design bis 25 Jahre, Marke 10 Jahre und beliebig verlängerbar."
+  },
+  {
+    "domain": "innovationsmanagement",
+    "front": "Innovationsumsatzanteil",
+    "back": "Umsatz mit neuen Produkten oder Services geteilt durch Gesamtumsatz. Er zeigt die Innovationskraft."
+  },
+  {
+    "domain": "innovationsmanagement",
+    "front": "Proof of Concept und Pilotprojekt",
+    "back": "PoC zeigt die Machbarkeit im Kleinen. Ein Pilotprojekt testet unter realen Bedingungen mit begrenztem Risiko."
+  },
+  {
+    "domain": "innovationsmanagement",
+    "front": "Not-invented-here-Syndrom",
+    "back": "Innovationsbarriere: Ideen werden abgelehnt, weil sie nicht aus dem eigenen Unternehmen stammen."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Invitatio ad offerendum",
+    "back": "Einladung zur Abgabe eines Angebots. Die Produktpräsentation im Shop ist meist keine verbindliche Offerte, das Angebot gibt erst der Kunde mit der Bestellung ab."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Was verlangt die Button-Lösung (§ 312j BGB)?",
+    "back": "Der Bestellbutton muss eindeutig auf die Zahlungspflicht hinweisen, zum Beispiel 'zahlungspflichtig bestellen'. Sonst kommt der Vertrag nicht zustande."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Wofür steht PDCA?",
+    "back": "Plan, Do, Check, Act: planen, umsetzen, überprüfen, standardisieren oder nachsteuern. Es ist der Kreislauf der kontinuierlichen Verbesserung."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Wie lang ist die regelmäßige Widerrufsfrist im Fernabsatz?",
+    "back": "Vierzehn Tage. Bei Waren beginnt sie grundsätzlich mit dem Erhalt der Ware."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Frist für die Rückzahlung nach Widerruf",
+    "back": "Spätestens vierzehn Tage nach Zugang des Widerrufs. Der Händler darf warten, bis die Ware zurück ist oder der Versand nachgewiesen wurde."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Was ist ein Swimlane-Diagramm?",
+    "back": "Eine Prozessdarstellung mit einer Bahn je Rolle oder Abteilung. So werden Zuständigkeiten und Übergaben sichtbar."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Risiko als Formel",
+    "back": "Risiko gleich Eintrittswahrscheinlichkeit mal Schadenshöhe, also der erwartete Schaden."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "ISO 9001 im Überblick",
+    "back": "Internationale Norm für Qualitätsmanagementsysteme. Sie fordert dokumentierte Prozesse und kontinuierliche Verbesserung."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "ISO 14001 im Überblick",
+    "back": "Norm für Umweltmanagementsysteme. EMAS ist das strengere europäische Gegenstück."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Cross-Docking",
+    "back": "Ware wird im Verteilzentrum direkt vom Wareneingang zum Warenausgang umgeschlagen, ohne zwischengelagert zu werden. Das spart Lagerfläche und Durchlaufzeit."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Click and Collect",
+    "back": "Der Kunde bestellt online und holt die Ware im Ladengeschäft ab. Ein typischer Omnichannel-Prozess."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Order-to-Cash",
+    "back": "Prozess vom Kundenauftrag bis zum Zahlungseingang, einschließlich Prüfung, Kommissionierung, Versand und Rechnung."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Prozesskostensatz",
+    "back": "Prozesskosten geteilt durch Prozessmenge. Er zeigt, was eine einzelne Ausführung des Prozesses kostet."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Lastenheft und Pflichtenheft",
+    "back": "Das Lastenheft beschreibt, was der Auftraggeber will. Das Pflichtenheft beschreibt, wie der Auftragnehmer es umsetzt."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Wann erhält der Kunde die Eingangsbestätigung nach § 312i BGB?",
+    "back": "Unverzüglich nach der Bestellung, auf elektronischem Weg. Sie ist meist noch keine Annahme des Angebots."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Gefahrübergang beim Verbrauchsgüterkauf",
+    "back": "Bei Versendung erst mit Ablieferung an den Verbraucher. Bis dahin trägt der Händler das Transportrisiko."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Verjährung der Mängelrechte bei neuen Sachen",
+    "back": "Zwei Jahre ab Ablieferung der Sache."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Wann entfällt das Widerrufsrecht typischerweise?",
+    "back": "Zum Beispiel bei Waren, die nach Kundenspezifikation angefertigt werden, oder bei schnell verderblicher Ware."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Wertersatz beim Widerruf",
+    "back": "Der Verbraucher schuldet Wertersatz für einen Wertverlust, der über die Prüfung der Ware hinausgeht, oder bei vorzeitig begonnenen Dienstleistungen."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Was regelt ein Service Level Agreement?",
+    "back": "Messbare Leistungsstandards wie Zustellzeit oder Verfügbarkeit, samt Folgen bei Nichterfüllung."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Kanban",
+    "back": "Pull-System, bei dem Nachschub durch tatsächlichen Verbrauch ausgelöst wird, nicht durch Prognosen."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Reverse Logistics",
+    "back": "Warenrückfluss vom Kunden zum Händler: Rücknahme, Prüfung, Wiederverkauf, Reparatur oder Entsorgung."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Ishikawa-Diagramm",
+    "back": "Ursache-Wirkungs-Diagramm. Es ordnet mögliche Ursachen eines Problems nach Kategorien wie Mensch, Maschine, Methode, Material."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Engpass im Prozess",
+    "back": "Der Schritt mit der längsten Bearbeitungszeit oder geringsten Kapazität. Er bestimmt die Leistung des gesamten Prozesses."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Make or buy",
+    "back": "Entscheidung zwischen Eigenleistung und Fremdbezug, getroffen nach Kosten, Qualität, Risiko und Know-how."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Verpackungsgesetz: Pflicht des Händlers",
+    "back": "Registrierung bei LUCID und Beteiligung an einem dualen System für systembeteiligungspflichtige Verpackungen."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Kündigungsschaltfläche (§ 312k BGB)",
+    "back": "Bei online abschließbaren Dauerschuldverhältnissen mit Verbrauchern muss eine leicht auffindbare Kündigungsmöglichkeit bereitstehen."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Wer ist auf einem Marktplatz Vertragspartner?",
+    "back": "In der Regel der Drittanbieter, nicht der Marktplatzbetreiber, es sei denn, dieser tritt selbst als Verkäufer auf."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Anfechtung wegen Erklärungsirrtums",
+    "back": "Nach § 119 BGB möglich, etwa bei falsch ausgezeichnetem Preis durch einen Fehler. Sie muss unverzüglich erklärt werden, und Schadensersatz kann folgen."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Muda",
+    "back": "Begriff aus dem Lean Management für Verschwendung, also Tätigkeiten ohne Kundennutzen."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "First-Pass-Yield",
+    "back": "Anteil der Durchläufe, die ohne Nacharbeit gelingen. Er misst die Prozessqualität."
+  },
+  {
+    "domain": "prozesse_vertrag",
+    "front": "Process Owner",
+    "back": "Verantwortliche Person für Ziele, Leistung und Weiterentwicklung eines Prozesses."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was besagt die Rom-I-Verordnung für Verbraucherverträge?",
+    "back": "Eine Rechtswahl des Händlers darf dem Verbraucher den zwingenden Schutz seines gewöhnlichen Aufenthaltsstaates nicht entziehen, wenn der Händler sein Angebot dorthin ausrichtet."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Wann erlischt das Widerrufsrecht spätestens bei fehlender Belehrung?",
+    "back": "Zwölf Monate und 14 Tage nach dem gesetzlichen Fristbeginn."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Wer ist Verbraucher im Sinne des BGB?",
+    "back": "Eine natürliche Person, die ein Rechtsgeschäft überwiegend weder für gewerbliche noch für selbständige berufliche Zwecke abschließt."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Wer ist Unternehmer im Sinne des BGB?",
+    "back": "Eine natürliche oder juristische Person, die beim Abschluss eines Rechtsgeschäfts in Ausübung ihrer gewerblichen oder selbständigen beruflichen Tätigkeit handelt."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was verlangt die Button-Lösung?",
+    "back": "Die Bestellschaltfläche muss eindeutig auf die Zahlungspflicht hinweisen, etwa mit 'zahlungspflichtig bestellen'. Sonst kommt der Vertrag nicht zustande."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was ist eine Zugangsbestätigung der Bestellung?",
+    "back": "Eine unverzügliche elektronische Nachricht, dass die Bestellung eingegangen ist. Sie ist meist noch keine Annahme des Kaufangebots."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was ist eine invitatio ad offerendum?",
+    "back": "Die Aufforderung zur Abgabe eines Angebots. Die Warenpräsentation im Shop ist eine solche, das Angebot gibt erst der Kunde ab."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Welche Waren sind typischerweise vom Widerruf ausgenommen?",
+    "back": "Nach Kundenspezifikation angefertigte Waren, schnell verderbliche Waren, entsiegelte Hygieneware sowie entsiegelte Datenträger mit Audio, Video oder Software."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Wann erlischt das Widerrufsrecht bei digitalen Inhalten?",
+    "back": "Wenn der Händler mit der Ausführung beginnt, der Verbraucher ausdrücklich zugestimmt hat und seinen Rechteverlust bestätigt hat."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Wer trägt die Kosten der Rücksendung nach einem Widerruf?",
+    "back": "Der Verbraucher, wenn der Händler ihn vor Vertragsschluss darüber informiert hat. Fehlt der Hinweis, trägt sie der Händler."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Welche Hinsendekosten erstattet der Händler nach Widerruf?",
+    "back": "Nur die Kosten der günstigsten angebotenen Standardlieferung."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Binnen welcher Zeit muss der Händler den Kaufpreis nach Widerruf zurückzahlen?",
+    "back": "Spätestens 14 Tage nach Zugang des Widerrufs. Er darf bis zum Rückerhalt der Ware oder dem Nachweis der Rücksendung warten."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Wann beginnt die Widerrufsfrist bei einem Dienstleistungsvertrag?",
+    "back": "Mit dem Vertragsschluss."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was bedeutet Wertersatz beim Widerruf?",
+    "back": "Der Verbraucher schuldet Ersatz für einen Wertverlust, der durch einen Umgang entsteht, der zur Prüfung der Ware nicht notwendig war."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was ist ein Fernabsatzvertrag?",
+    "back": "Ein Vertrag zwischen Unternehmer und Verbraucher, der unter ausschließlicher Verwendung von Fernkommunikationsmitteln in einem dafür organisierten Vertriebssystem geschlossen wird."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Wie lang ist die gesetzliche Gewährleistungsfrist bei neuer Ware?",
+    "back": "Zwei Jahre ab Ablieferung der Ware."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was besagt die Beweislastumkehr beim Verbrauchsgüterkauf?",
+    "back": "Zeigt sich ein Mangel innerhalb von zwölf Monaten, wird vermutet, dass er schon bei Übergabe vorlag."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Welche Mängelrechte hat der Käufer in welcher Reihenfolge?",
+    "back": "Zuerst Nacherfüllung durch Reparatur oder Ersatzlieferung, danach Rücktritt oder Minderung und gegebenenfalls Schadensersatz."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was ist der Unterschied zwischen Gewährleistung und Garantie?",
+    "back": "Gewährleistung ist gesetzlich und richtet sich gegen den Verkäufer. Garantie ist ein freiwilliges Zusatzversprechen, meist des Herstellers."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was regelt die Preisangabenverordnung (PAngV)?",
+    "back": "Wie Preise gegenüber Verbrauchern anzugeben sind: Gesamtpreis, Grundpreis und Regeln für Preisermäßigungen."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was ist der Grundpreis?",
+    "back": "Der Preis je Mengeneinheit, meist je Kilogramm oder Liter, damit Verbraucher Produkte vergleichen können."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Welcher Preis ist bei Preisermäßigungen anzugeben?",
+    "back": "Der niedrigste Gesamtpreis der letzten 30 Tage vor der Ermäßigung."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was verlangt die Anbieterkennzeichnung nach dem DDG?",
+    "back": "Leicht erkennbare, unmittelbar erreichbare und ständig verfügbare Angaben zu Name, Anschrift und elektronischer Kontaktmöglichkeit, bei Eintragung auch Register und USt-IdNr."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Welches Gesetz hat seit Mai 2024 das TMG ersetzt?",
+    "back": "Das Digitale-Dienste-Gesetz (DDG)."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was ist die Einbeziehung von AGB?",
+    "back": "Das Wirksamwerden der AGB im Vertrag: Der Kunde muss auf sie hingewiesen werden und zumutbar Kenntnis nehmen können."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was ist eine überraschende Klausel?",
+    "back": "Eine AGB-Regelung, mit der der Kunde nach den Umständen nicht rechnen muss. Sie wird nicht Vertragsbestandteil."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Wann ist E-Mail-Werbung ohne Einwilligung zulässig?",
+    "back": "Nur bei der Bestandskundenausnahme: Adresse aus einem Verkauf, eigene ähnliche Waren, kein Widerspruch und Hinweis auf das Widerspruchsrecht."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was ist Double-Opt-in?",
+    "back": "Ein Anmeldeverfahren, bei dem der Nutzer seine Einwilligung zusätzlich über einen Bestätigungslink bestätigt. Es dient dem Nachweis."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Wann ist Werbung nach dem UWG irreführend?",
+    "back": "Wenn sie unwahre oder zur Täuschung geeignete Angaben enthält, etwa über Preis, Verfügbarkeit oder Befristung eines Angebots."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was ist eine strafbewehrte Unterlassungserklärung?",
+    "back": "Das Versprechen, einen Rechtsverstoß künftig zu unterlassen, verbunden mit einer Vertragsstrafe. Sie beseitigt die Wiederholungsgefahr."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was ist eine Abmahnung?",
+    "back": "Die Aufforderung eines Mitbewerbers oder Verbands, einen Rechtsverstoß zu beenden und meist eine Unterlassungserklärung abzugeben."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Seit wann gilt die E-Rechnungs-Empfangspflicht im B2B?",
+    "back": "Seit dem 1. Januar 2025 müssen inländische Unternehmen strukturierte E-Rechnungen empfangen können."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Wie lange werden Buchungsbelege aufbewahrt?",
+    "back": "Acht Jahre. Handelsbriefe werden sechs Jahre aufbewahrt."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was gilt für Zahlungsaufschläge bei Standardzahlungsarten?",
+    "back": "Aufschläge für Überweisung, Lastschrift und gängige Karten sind verboten. Eine unentgeltliche gängige Zahlungsart muss angeboten werden."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was verlangt das Verpackungsgesetz von Online-Händlern?",
+    "back": "Registrierung bei der Zentralen Stelle Verpackungsregister und Beteiligung an einem dualen System für befüllte Verkaufs- und Versandverpackungen."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was verlangt das ElektroG vom Händler, der Elektrogeräte erstmals in Verkehr bringt?",
+    "back": "Registrierung bei der Stiftung Elektro-Altgeräte Register und Beachtung der Rücknahme- und Kennzeichnungspflichten."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Für wen gilt das Barrierefreiheitsstärkungsgesetz bei Webshops?",
+    "back": "Seit dem 28. Juni 2025 für Online-Shops gegenüber Verbrauchern. Kleinstunternehmen mit weniger als zehn Beschäftigten und höchstens zwei Millionen Euro Umsatz oder Bilanzsumme sind bei Dienstleistungen ausgenommen."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Was ist die Kündigungsschaltfläche?",
+    "back": "Eine leicht zugängliche Schaltfläche, über die Verbraucher Dauerschuldverhältnisse im Internet beenden können."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Welche Grenzen gelten seit 2025 für Kleinunternehmer?",
+    "back": "Vorjahresumsatz bis 25.000 Euro und laufender Umsatz bis 100.000 Euro."
+  },
+  {
+    "domain": "recht_ecommerce",
+    "front": "Welche Frist gilt für die Rücksendung der Ware nach einem Widerruf?",
+    "back": "Unverzüglich, spätestens binnen 14 Tagen nach Erklärung des Widerrufs."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was ist ein personenbezogenes Datum?",
+    "back": "Jede Information, die sich auf eine identifizierte oder identifizierbare natürliche Person bezieht, zum Beispiel Name, Adresse oder IP-Adresse."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Nenne die Grundsätze des Artikels 5 DSGVO.",
+    "back": "Rechtmäßigkeit, Transparenz, Zweckbindung, Datenminimierung, Richtigkeit, Speicherbegrenzung, Integrität und Vertraulichkeit sowie Rechenschaftspflicht."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was ist die Datenminimierung?",
+    "back": "Es dürfen nur Daten verarbeitet werden, die für den Zweck erforderlich sind."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Nenne drei Rechtsgrundlagen nach Artikel 6 DSGVO.",
+    "back": "Einwilligung, Vertragserfüllung und berechtigtes Interesse; außerdem rechtliche Verpflichtung, lebenswichtige Interessen und öffentliches Interesse."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Wie lange hat man Zeit für eine Antwort auf einen Auskunftsantrag?",
+    "back": "Grundsätzlich einen Monat, bei Komplexität verlängerbar."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Welche Frist gilt für die Meldung einer Datenpanne an die Aufsichtsbehörde?",
+    "back": "Möglichst binnen 72 Stunden nach Bekanntwerden, wenn ein Risiko für die Betroffenen besteht."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Wann ist ein Datenschutzbeauftragter in Deutschland zu benennen?",
+    "back": "Regelmäßig ab 20 Personen, die ständig mit automatisierter Verarbeitung personenbezogener Daten beschäftigt sind, oder wenn die Art der Verarbeitung es verlangt."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was ist ein Verzeichnis von Verarbeitungstätigkeiten?",
+    "back": "Eine Dokumentation der Verarbeitungen mit Zweck, Datenkategorien, Empfängern, Fristen und Schutzmaßnahmen."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was regelt ein Auftragsverarbeitungsvertrag?",
+    "back": "Die Verarbeitung personenbezogener Daten im Auftrag nach Weisung, inklusive Gegenstand, Dauer, Zweck, Datenarten und Sicherheitsmaßnahmen."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was ist die Datenschutz-Folgenabschätzung?",
+    "back": "Eine Risikoanalyse vor Verarbeitungen mit voraussichtlich hohem Risiko für die Betroffenen."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was bedeutet das Recht auf Datenübertragbarkeit?",
+    "back": "Betroffene dürfen ihre bereitgestellten Daten in strukturiertem, gängigem Format erhalten und weitergeben lassen."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was regelt Artikel 17 DSGVO?",
+    "back": "Das Recht auf Löschung (Vergessenwerden), vorbehaltlich gesetzlicher Aufbewahrungspflichten."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Wie lange sind Buchungsbelege aufzubewahren?",
+    "back": "Acht Jahre nach aktueller Rechtslage."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Wie lange sind Handels- und Geschäftsbriefe aufzubewahren?",
+    "back": "Sechs Jahre."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Wann ist eine Einwilligung wirksam?",
+    "back": "Wenn sie freiwillig, informiert, eindeutig und für den bestimmten Fall erteilt wurde und jederzeit widerrufbar ist."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was verbietet das Kopplungsverbot?",
+    "back": "Einen Vertrag von einer nicht erforderlichen Einwilligung abhängig zu machen."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was sind besondere Kategorien personenbezogener Daten?",
+    "back": "Etwa Gesundheitsdaten, biometrische und genetische Daten, Herkunft, religiöse Überzeugung und Gewerkschaftszugehörigkeit."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was bedeutet Pseudonymisierung?",
+    "back": "Identifizierende Merkmale werden ersetzt; eine Zuordnung ist nur mit getrennt gehaltenen Zusatzinformationen möglich."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was unterscheidet Anonymisierung von Pseudonymisierung?",
+    "back": "Bei Anonymisierung ist der Personenbezug unumkehrbar entfernt, bei Pseudonymisierung bleiben die Daten personenbezogen."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was bedeutet Privacy by Design?",
+    "back": "Datenschutz wird von Beginn an in Systeme und Prozesse eingebaut, einschließlich datenschutzfreundlicher Voreinstellungen."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was fordert Artikel 32 DSGVO?",
+    "back": "Technische und organisatorische Maßnahmen für ein angemessenes Schutzniveau der Verarbeitung."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Nenne zwei technische und zwei organisatorische Maßnahmen.",
+    "back": "Technisch: Verschlüsselung, Zugriffskontrolle. Organisatorisch: Schulungen, Berechtigungskonzepte."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Wie hoch ist der Bußrahmen bei schweren Verstößen?",
+    "back": "Bis zu 20 Millionen Euro oder 4 Prozent des weltweiten Jahresumsatzes, je nachdem, was höher ist."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was bedeutet gemeinsame Verantwortlichkeit?",
+    "back": "Mehrere Stellen entscheiden gemeinsam über Zwecke und Mittel der Verarbeitung; eine Vereinbarung ist erforderlich."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was war die Folge von Schrems II?",
+    "back": "Das EU-US Privacy Shield wurde 2020 für ungültig erklärt; Standardvertragsklauseln erfordern eine Prüfung im Einzelfall."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was ist das EU-US Data Privacy Framework?",
+    "back": "Ein Angemessenheitsbeschluss der EU-Kommission von 2023 für Datenübermittlungen an zertifizierte US-Unternehmen."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Wofür braucht man nach TDDDG eine Einwilligung?",
+    "back": "Für Speicherung von oder Zugriff auf Informationen im Endgerät, die nicht unbedingt erforderlich sind, etwa Tracking-Cookies."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Wie muss ein Cookie-Banner gestaltet sein?",
+    "back": "Ablehnen muss ebenso einfach sein wie Zustimmen; keine voreingestellten Häkchen."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was ist Profiling?",
+    "back": "Automatisierte Verarbeitung, die persönliche Aspekte bewertet, etwa Verhalten oder Vorlieben."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was gilt beim Widerspruch gegen Direktwerbung?",
+    "back": "Die Werbenutzung ist unverzüglich zu beenden."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Welche Aufgabe hat die Aufsichtsbehörde?",
+    "back": "Sie überwacht die Einhaltung der DSGVO, berät, prüft Beschwerden und kann Maßnahmen und Bußgelder verhängen."
+  },
+  {
+    "domain": "datenschutz_dsgvo",
+    "front": "Was regelt Artikel 82 DSGVO?",
+    "back": "Den Schadensersatzanspruch von Betroffenen bei materiellen und immateriellen Schäden durch Verstöße."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Bezugspreis (Einstandspreis)",
+    "back": "Listeneinkaufspreis minus Rabatt minus Skonto plus Bezugskosten (Fracht, Verpackung, Zoll). Er ist die Basis der Kalkulation."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Selbstkosten in der Handelskalkulation",
+    "back": "Bezugspreis plus Handlungskosten. Die Handlungskosten umfassen Personal, Miete, Software, Marketing und andere Gemeinkosten."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Barverkaufspreis",
+    "back": "Selbstkosten plus Gewinnzuschlag. Auf ihn werden danach Kundenskonto und Rabatt aufgeschlagen."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Wie ergibt sich der Zielverkaufspreis?",
+    "back": "Barverkaufspreis geteilt durch (1 minus Skontosatz). Das Kundenskonto wird im Hundert gerechnet, weil es vom Zielpreis abgezogen wird."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Wie wird der Bruttoverkaufspreis berechnet?",
+    "back": "Netto-Listenverkaufspreis mal (1 plus Umsatzsteuersatz), also mal 1,19 bei 19 Prozent oder mal 1,07 bei 7 Prozent."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Handelsspanne",
+    "back": "(Verkaufspreis minus Bezugspreis) geteilt durch Verkaufspreis mal 100. Der Rohaufschlag bezieht sich auf den Verkaufspreis."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Kalkulationszuschlag",
+    "back": "(Verkaufspreis minus Bezugspreis) geteilt durch Bezugspreis mal 100. Der Rohaufschlag bezieht sich auf den Einkaufspreis."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Kalkulationsfaktor",
+    "back": "Verkaufspreis geteilt durch Bezugspreis. Mit ihm lässt sich der Verkaufspreis direkt aus dem Bezugspreis berechnen."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Umrechnung Zuschlag in Spanne",
+    "back": "Spanne gleich Zuschlag geteilt durch (100 plus Zuschlag) mal 100. Beispiel: 25 Prozent Zuschlag entsprechen 20 Prozent Spanne."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Umrechnung Spanne in Zuschlag",
+    "back": "Zuschlag gleich Spanne geteilt durch (100 minus Spanne) mal 100. Beispiel: 20 Prozent Spanne entsprechen 25 Prozent Zuschlag."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Rückwärtskalkulation",
+    "back": "Vom Marktpreis wird schrittweise zurückgerechnet bis zum höchstens zulässigen Bezugspreis. Sie zeigt, was der Einkauf maximal zahlen darf."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Differenzkalkulation",
+    "back": "Vergleich von Marktpreis und kalkuliertem Preis. Die Differenz zeigt Gewinn oder Verlust oder die notwendige Anpassung."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Variable Kosten",
+    "back": "Kosten, die mit der Absatzmenge steigen oder sinken, etwa Wareneinsatz, Versand, Verpackung und Zahlungsgebühren."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Fixkosten",
+    "back": "Kosten, die unabhängig von der Absatzmenge anfallen, etwa Miete, Gehälter, Softwarelizenzen und Abschreibungen."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Nettopreis aus Bruttopreis berechnen",
+    "back": "Brutto geteilt durch (1 plus Steuersatz), also durch 1,19 bei 19 Prozent. Die Umsatzsteuer ist die Differenz zwischen Brutto und Netto."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Deckungsbeitragsquote",
+    "back": "Deckungsbeitrag geteilt durch Nettoumsatz mal 100. Sie zeigt, wie viel Prozent jedes Umsatz-Euros für Fixkosten und Gewinn bleiben."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Break-even-Menge",
+    "back": "Fixkosten geteilt durch Stückdeckungsbeitrag. Ab dieser Menge arbeitet das Produkt ohne Verlust."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Break-even-Umsatz",
+    "back": "Fixkosten geteilt durch Deckungsbeitragsquote. Der Umsatz, ab dem der Gewinn beginnt."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Sicherheitsabstand",
+    "back": "(Planmenge minus Break-even-Menge) geteilt durch Planmenge mal 100. Er zeigt, wie weit der Absatz sinken darf, bevor Verlust entsteht."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Kurzfristige und langfristige Preisuntergrenze",
+    "back": "Kurzfristig sind es die variablen Stückkosten, langfristig die Vollkosten einschließlich Fixkostenanteil."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Engpassbezogener Deckungsbeitrag",
+    "back": "Deckungsbeitrag je Einheit des Engpasses (zum Beispiel je Packminute). Er entscheidet bei knappen Kapazitäten über die Rangfolge."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Nettoumsatz nach Retouren",
+    "back": "Bruttoumsatz minus Warenwert der Retouren. Bei 50.000 Euro und 18 Prozent wertmäßiger Retourenquote bleiben 41.000 Euro."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Retourenkosten",
+    "back": "Rücksendung, Prüfung, Wiedereinlagerung, Wertminderung und entgangene Zahlungsgebühren je Retoure, hochgerechnet auf die Menge."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "CAC (Customer Acquisition Cost)",
+    "back": "Alle Kosten der Neukundengewinnung geteilt durch die Zahl neu gewonnener Kunden."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "CLV (Customer Lifetime Value)",
+    "back": "Erwarteter Deckungsbeitrag eines Kunden über die gesamte Beziehung, zum Beispiel Warenkorb mal Bestellungen mal Jahre mal Marge."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Verhältnis CLV zu CAC",
+    "back": "Gilt bei etwa 3 zu 1 oder höher als gesund. Liegt es darunter, werden Neukunden zu teuer gewonnen."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "ROAS (Return on Ad Spend)",
+    "back": "Werbeumsatz geteilt durch Werbekosten. Er sagt nichts über den Gewinn, solange die Marge nicht berücksichtigt wird."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Break-even-ROAS",
+    "back": "1 geteilt durch die Marge. Bei 25 Prozent Marge liegt er bei 4, darunter macht die Kampagne Verlust."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "ROI (Return on Investment)",
+    "back": "(Ertrag bzw. Deckungsbeitrag minus Investition) geteilt durch Investition mal 100. Er misst die Rendite des eingesetzten Kapitals."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Conversion Rate",
+    "back": "Bestellungen geteilt durch Besuche (Sitzungen) mal 100. Sie zeigt, wie viele Besucher zu Käufern werden."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Warenkorbwert (AOV)",
+    "back": "Umsatz geteilt durch Anzahl der Bestellungen. Er lässt sich durch Cross-Selling, Mindestbestellwert und Bundles erhöhen."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Warenkorbabbruchquote",
+    "back": "Abgebrochene Warenkörbe geteilt durch angelegte Warenkörbe mal 100. Hohe Werte weisen auf Hürden im Checkout hin."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "CTR (Click-Through-Rate)",
+    "back": "Klicks geteilt durch Impressionen mal 100. Sie zeigt, wie ansprechend Anzeige oder Betreff sind."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "CPC und CPO",
+    "back": "CPC gleich Kosten je Klick, CPO gleich Kosten je Bestellung. Der CPO ergibt sich aus Kosten geteilt durch Bestellungen."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "CPM (Tausenderkontaktpreis)",
+    "back": "Kosten geteilt durch Impressionen mal 1.000. Er wird bei Reichweitenkampagnen abgerechnet."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Wirtschaftlichkeit",
+    "back": "Ertrag geteilt durch Aufwand. Ein Wert über 1 bedeutet, dass der Ertrag den Aufwand übersteigt."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Wiederkaufsrate und Churn",
+    "back": "Wiederkaufsrate gleich Kunden mit Folgekauf geteilt durch alle Kunden. Churn gleich verlorene Kunden geteilt durch Anfangsbestand."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Mengenrabatt und Bonus",
+    "back": "Mengenrabatt ist ein sofortiger Preisnachlass bei großer Abnahmemenge und mindert den Listenpreis. Ein Bonus wird nachträglich für das Erreichen einer Umsatzgrenze gewährt."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Zinskosten der Lagerhaltung",
+    "back": "Durchschnittlicher Lagerbestand mal Kapitalkostensatz. 80.000 Euro gebundenes Kapital bei 5 Prozent kosten 4.000 Euro im Jahr."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Liquiditätsgrade 1 bis 3",
+    "back": "Grad 1: liquide Mittel durch kurzfristige Verbindlichkeiten. Grad 2: zusätzlich Forderungen. Grad 3: zusätzlich Vorräte."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Umsatzrentabilität",
+    "back": "Gewinn geteilt durch Umsatz mal 100. Sie zeigt, wie viel von jedem Umsatz-Euro als Gewinn bleibt."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Bruttomarge (Rohertragsquote)",
+    "back": "Rohertrag (Umsatz minus Wareneinsatz) geteilt durch Umsatz mal 100."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Eigenkapitalrentabilität",
+    "back": "Gewinn geteilt durch Eigenkapital mal 100. Sie zeigt die Verzinsung des Eigenkapitals."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Gesamtkapitalrentabilität",
+    "back": "(Gewinn plus Fremdkapitalzinsen) geteilt durch Gesamtkapital mal 100. Sie zeigt die Verzinsung des gesamten Kapitals."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Nutzwertanalyse",
+    "back": "Entscheidungsverfahren: Kriterien werden gewichtet, Alternativen bewertet, Punkte mal Gewicht ergeben den Nutzwert. Die höchste Summe gewinnt."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Effektiver Skontozins",
+    "back": "Skontosatz geteilt durch (100 minus Skontosatz) mal 360 geteilt durch (Zahlungsziel minus Skontofrist in Tagen)."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Lineare Abschreibung",
+    "back": "Anschaffungskosten geteilt durch Nutzungsdauer. Der Betrag ist in jedem Jahr gleich hoch."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Zinsformel für Tage",
+    "back": "Zinsen gleich Kapital mal Zinssatz mal Tage geteilt durch 360 (deutsche kaufmännische Zinsrechnung)."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Zahllast (Umsatzsteuer)",
+    "back": "Umsatzsteuer aus Verkäufen minus Vorsteuer aus Einkäufen. Der Saldo wird an das Finanzamt abgeführt."
+  },
+  {
+    "domain": "kalkulation_kennzahlen",
+    "front": "Amortisationszeit",
+    "back": "Investition geteilt durch jährlichen (oder monatlichen) Rückfluss. Sie zeigt, wann sich eine Investition bezahlt gemacht hat."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Was ist ein internes Kontrollsystem (IKS)?",
+    "back": "Die Gesamtheit aller Regeln und Maßnahmen eines Unternehmens, die Fehler und Betrug verhindern oder aufdecken und verlässliche Zahlen sichern."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Funktionstrennung",
+    "back": "Unvereinbare Aufgaben wie Anlegen, Bestellen und Bezahlen liegen bei verschiedenen Personen, damit Fehler oder Betrug nicht allein verborgen werden können."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Vier-Augen-Prinzip",
+    "back": "Kritische Vorgänge, etwa hohe Zahlungen, werden von einer zweiten Person geprüft und freigegeben."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Prozessintegrierte und prozessunabhängige Kontrolle",
+    "back": "Prozessintegriert wirkt im Ablauf selbst, zum Beispiel Pflichtfelder im Formular. Prozessunabhängig prüft von außerhalb, etwa die interne Revision."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Soll-Ist-Vergleich",
+    "back": "Gegenüberstellung von Plan- und Istwerten, um Abweichungen zu erkennen, Ursachen zu klären und Maßnahmen abzuleiten."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Relative Abweichung berechnen",
+    "back": "(Istwert minus Planwert) geteilt durch Planwert mal 100. Basis ist immer der Planwert."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Preis- und Mengenabweichung",
+    "back": "Preisabweichung = (Istpreis minus Planpreis) mal Istmenge. Mengenabweichung = (Istmenge minus Planmenge) mal Planpreis. Beide zusammen ergeben die Gesamtabweichung."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Linear- und First-Click-Attribution",
+    "back": "First Click rechnet den ganzen Wert dem ersten Kontakt zu, linear verteilt ihn zu gleichen Teilen auf alle Kontaktpunkte."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Frühindikator und Spätindikator",
+    "back": "Frühindikatoren wie Warenkörbe und Anfragen laufen der Entwicklung voraus. Spätindikatoren wie Umsatz und Gewinn beschreiben Vergangenes."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Vier Perspektiven der Balanced Scorecard",
+    "back": "Finanzen, Kunden, interne Prozesse sowie Lernen und Entwicklung."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "ROAS",
+    "back": "Return on Advertising Spend: Umsatz aus Werbung geteilt durch Werbeausgaben. 36.000 Euro Umsatz bei 8.000 Euro Kosten ergeben 4,5."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Besucherwert im Shop",
+    "back": "Umsatz geteilt durch Besucher. Er verbindet Conversion Rate und Warenkorbwert: 156.000 Euro bei 48.000 Besuchern ergeben 3,25 Euro."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Customer Lifetime Value (CLV)",
+    "back": "Der Deckungsbeitrag, den ein Kunde über die gesamte Dauer der Kundenbeziehung erwirtschaftet. Er sollte deutlich über dem CAC liegen."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Click-to-Open-Rate",
+    "back": "Klicks geteilt durch Öffnungen mal 100. Sie zeigt, wie überzeugend der Inhalt einer geöffneten E-Mail ist."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Exponentielle Glättung",
+    "back": "Neue Prognose gleich alte Prognose plus Alpha mal (Istwert minus alte Prognose). Ein kleines Alpha reagiert träge, ein großes schnell."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Durchschnittlicher Warenkorbwert (AOV)",
+    "back": "Umsatz geteilt durch Anzahl der Bestellungen."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Kommissionierfehlerquote",
+    "back": "Fehlerhafte Sendungen geteilt durch alle kommissionierten Sendungen mal 100. Sie misst die Qualität im Lager."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Lagerumschlagshäufigkeit und Lagerdauer",
+    "back": "Umschlag = Wareneinsatz geteilt durch durchschnittlichen Lagerbestand. Lagerdauer = 360 Tage geteilt durch Umschlag."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Liquidität 1., 2. und 3. Grades",
+    "back": "1. Grad: flüssige Mittel durch kurzfristige Verbindlichkeiten. 2. Grad: zusätzlich Forderungen. 3. Grad: zusätzlich Vorräte."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Eigenkapitalquote",
+    "back": "Eigenkapital geteilt durch Gesamtkapital mal 100. Sie zeigt die finanzielle Unabhängigkeit."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Kostenarten, Kostenstellen und Kostenträger",
+    "back": "Kostenart: welche Kosten entstehen. Kostenstelle: wo sie entstehen. Kostenträger: wofür sie entstehen, etwa ein Auftrag oder Produkt."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "DuPont-Schema",
+    "back": "ROI = Umsatzrentabilität mal Kapitalumschlag. Der Ertrag hängt von Gewinnspanne und Kapitaleinsatz ab."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Lieferservicegrad",
+    "back": "Termingerecht und vollständig gelieferte Aufträge geteilt durch alle Aufträge mal 100. 9.600 von 10.000 ergeben 96 Prozent."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Deckungsbeitrag",
+    "back": "Erlös minus variable Kosten. Er trägt zur Deckung der Fixkosten und zum Gewinn bei."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Kurzfristige Preisuntergrenze",
+    "back": "Die variablen Stückkosten, solange Kapazität frei ist und die Fixkosten ohnehin anfallen."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Marketingkostenquote",
+    "back": "Marketingkosten geteilt durch Umsatz mal 100. 42.000 Euro bei 560.000 Euro Umsatz ergeben 7,5 Prozent."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "ABC-Analyse",
+    "back": "Einteilung nach Wertanteil: A wenige Artikel mit hohem Wert, B mittel, C viele Artikel mit geringem Wert. Die Steuerung folgt der Einteilung."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Pareto-Prinzip",
+    "back": "80-zu-20-Regel: Ein kleiner Teil der Kunden oder Artikel bringt den größten Teil des Ergebnisses."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Kohortenanalyse",
+    "back": "Gruppen von Kunden mit gleichem Startzeitpunkt werden über die Zeit verglichen, etwa auf Wiederkauf."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Net Promoter Score (NPS)",
+    "back": "Anteil Promotoren minus Anteil Detraktoren in Prozentpunkten. Passive werden nicht gezählt."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Last-Click-Attribution",
+    "back": "Der gesamte Wert eines Kaufs wird dem letzten Kontaktpunkt vor dem Kauf zugerechnet."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "UTM-Parameter",
+    "back": "Anhänge in Links, die Quelle, Medium und Kampagne eines Besuchs kennzeichnen, damit die Webanalyse ihn zuordnen kann."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Nicht erforderliche Cookies (TDDDG)",
+    "back": "Analyse- und Marketing-Cookies dürfen erst nach vorheriger, informierter Einwilligung gesetzt werden."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Data Warehouse",
+    "back": "Zentrale, historisierte Datenhaltung, die Daten aus mehreren Quellsystemen für Auswertungen zusammenführt."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Single Source of Truth",
+    "back": "Eine einheitliche, abgestimmte Datenquelle, damit alle Abteilungen mit denselben Zahlen und Definitionen arbeiten."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Prozesskostenrechnung",
+    "back": "Verteilt Gemeinkosten nach Prozessen und Kostentreibern, etwa Kosten je Retourenbearbeitung."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Fixkostendegression",
+    "back": "Mit steigender Menge sinken die Fixkosten je Stück, weil sie auf mehr Einheiten verteilt werden."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Aufbewahrungsfristen nach AO (Stand 2026)",
+    "back": "Buchungsbelege 8 Jahre, Handels- und Geschäftsbriefe 6 Jahre, Bücher und Jahresabschlüsse 10 Jahre."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Zahlungsabgleich (Reconciliation)",
+    "back": "Zahlungseingänge werden Bestellungen zugeordnet, um Fehler, Doppelbuchungen und Betrug zu erkennen."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Chargeback",
+    "back": "Rückbuchung einer Kartenzahlung, die der Karteninhaber bei seiner Bank beanstandet hat. Es ist ein Zahlungsrisiko des Händlers."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Rollierende Planung",
+    "back": "Der Plan wird laufend aktualisiert und am Ende um einen neuen Zeitabschnitt verlängert, sodass der Planungshorizont gleich bleibt."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Gewinn und Liquidität",
+    "back": "Gewinn entsteht bei Verkauf, Zahlungsfähigkeit hängt vom Geldfluss ab. Ein Unternehmen kann trotz Gewinn zahlungsunfähig werden."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Gliederungs-, Beziehungs- und Indexzahl",
+    "back": "Gliederungszahl: Teil zum Ganzen. Beziehungszahl: zwei verschiedenartige Größen. Indexzahl: Wert bezogen auf ein Basisjahr gleich 100."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Skonto als Finanzierung",
+    "back": "Effektiver Jahreszins = Skonto geteilt durch (100 minus Skonto) mal 360 geteilt durch Tage zwischen Skontofrist und Zahlungsziel."
+  },
+  {
+    "domain": "controlling_analyse",
+    "front": "Kapitalwertmethode",
+    "back": "Alle künftigen Rückflüsse werden auf heute abgezinst, die Anschaffungsauszahlung wird abgezogen. Ein positiver Kapitalwert lohnt sich."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Formel Conversion Rate",
+    "back": "Bestellungen geteilt durch Besuche (Sitzungen) mal 100 Prozent."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Formel durchschnittlicher Warenkorbwert (AOV)",
+    "back": "Umsatz geteilt durch Anzahl der Bestellungen."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Warenkorbabbruchquote berechnen",
+    "back": "Nicht abgeschlossene Warenkörbe geteilt durch alle angelegten Warenkörbe mal 100 Prozent."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Umsatz je Besucher",
+    "back": "Conversion Rate mal durchschnittlicher Warenkorbwert."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Makro- und Mikro-Conversion",
+    "back": "Makro-Conversion ist das Hauptziel, etwa der Kauf. Mikro-Conversions sind Zwischenschritte wie Newsletter-Anmeldung oder Wunschzettel."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Ausstiegsrate",
+    "back": "Anteil der Sitzungen, in denen eine Seite als letzte betrachtet wurde. Anders als beim Absprung zählen auch Besuche mit mehreren Seiten."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Phasen der Customer Journey",
+    "back": "Awareness, Consideration, Kaufentscheidung, Nutzung und Bindung (Retention) sowie Weiterempfehlung (Advocacy)."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Was ist ein Touchpoint?",
+    "back": "Jeder Kontaktpunkt zwischen Kunde und Unternehmen, z. B. Anzeige, Shop, Newsletter, Paket oder Support."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Was ist eine Persona?",
+    "back": "Ein fiktiver, aus Daten und Interviews abgeleiteter Zielgruppen-Archetyp, der Gestaltung und Kommunikation am Kunden ausrichtet."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Was zeigt eine Heatmap?",
+    "back": "Wo Nutzer klicken, bewegen oder scrollen, farblich nach Häufigkeit dargestellt, um Aufmerksamkeit und Schwachstellen zu erkennen."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Regeln für einen A/B-Test",
+    "back": "Eine Variable ändern, Besucher zufällig zuteilen, ausreichend Stichprobe und volle Wochenzyklen abwarten, vorab Ziel festlegen."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Die drei Core Web Vitals",
+    "back": "LCP (Ladegeschwindigkeit), INP (Reaktion auf Eingaben) und CLS (visuelle Stabilität des Layouts)."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Gute Schwellenwerte der Core Web Vitals",
+    "back": "LCP höchstens 2,5 Sekunden, INP höchstens 200 Millisekunden, CLS höchstens 0,1."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Nielsens Heuristik Sichtbarkeit des Systemstatus",
+    "back": "Nutzer sollen jederzeit sehen, was das System tut und wo sie stehen, z. B. Fortschrittsanzeige im Checkout."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Wie berechnet man den Net Promoter Score?",
+    "back": "Prozent Promotoren (Werte 9 bis 10) minus Prozent Detraktoren (Werte 0 bis 6). Passive (7 bis 8) zählen nicht."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Wofür steht CES?",
+    "back": "Customer Effort Score: misst, wie viel Aufwand Kunden für ein Anliegen oder einen Prozess empfinden."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Customer Lifetime Value (einfache Formel)",
+    "back": "Marge je Bestellung mal Bestellungen pro Jahr mal Kundenbindungsdauer in Jahren."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Formel CAC",
+    "back": "Marketing- und Vertriebskosten einer Periode geteilt durch die Zahl der gewonnenen Neukunden."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Gesunde Relation von CLV zu CAC",
+    "back": "Häufig wird ein Verhältnis von mindestens 3 zu 1 als Richtwert genannt, abhängig von Branche und Marge."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Formel ROAS und Break-even-ROAS",
+    "back": "ROAS ist Werbeumsatz geteilt durch Werbeausgaben. Break-even-ROAS ist 1 geteilt durch die Marge."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Formel CTR",
+    "back": "Klicks geteilt durch Impressionen mal 100 Prozent."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Formel CPC und CPO",
+    "back": "CPC: Werbekosten geteilt durch Klicks. CPO: Werbekosten geteilt durch Bestellungen."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Formel Retourenquote",
+    "back": "Retournierte Sendungen oder Artikel geteilt durch alle versendeten, mal 100 Prozent."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Pain Point",
+    "back": "Eine Stelle in der Customer Journey, an der Kunden Hürden oder Frust erleben und eventuell abbrechen. Ansatzpunkt für Verbesserungen."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Was untersucht eine Kohortenanalyse?",
+    "back": "Das Verhalten von Gruppen mit gleichem Startzeitpunkt, z. B. Wiederkauf nach Erstkaufmonat, über die Zeit."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Was bedeutet RFM?",
+    "back": "Recency (Zeit seit letztem Kauf), Frequency (Kaufhäufigkeit), Monetary Value (Umsatz): Kriterien zur Kundensegmentierung."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Showrooming und Webrooming",
+    "back": "Showrooming: im Laden informieren, online kaufen. Webrooming: online informieren, im Laden kaufen."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Cross-Selling und Up-Selling",
+    "back": "Cross-Selling bietet passende Ergänzungen an. Up-Selling bietet ein höherwertiges Produkt statt des gewählten an."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Hick'sches Gesetz",
+    "back": "Je mehr Auswahlmöglichkeiten, desto länger die Entscheidungszeit. Daher Auswahl reduzieren und klar strukturieren."
+  },
+  {
+    "domain": "ux_conversion",
+    "front": "Barrierefreiheit im Onlineshop: Maßstab",
+    "back": "WCAG 2.1 Stufe AA über die Norm EN 301 549. Das Barrierefreiheitsstärkungsgesetz gilt seit 28. Juni 2025, mit Ausnahme für Kleinstunternehmen bei Dienstleistungen."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Vier Seiten einer Nachricht (Schulz von Thun)",
+    "back": "Sachinhalt, Selbstoffenbarung, Beziehung und Appell."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Erstes Axiom von Watzlawick",
+    "back": "Man kann nicht nicht kommunizieren. Auch Schweigen sendet eine Botschaft."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Ich-Botschaft",
+    "back": "Beschreibt Wahrnehmung und Wirkung aus eigener Sicht ohne Vorwurf, zum Beispiel 'Mir fällt auf, dass ... und das beunruhigt mich.'"
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Aktives Zuhören",
+    "back": "Aufmerksam zuhören, Gehörtes mit eigenen Worten zusammenfassen und nachfragen."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Johari-Fenster: blinder Fleck",
+    "back": "Verhalten, das andere sehen, der Betroffene selbst aber nicht. Feedback verkleinert ihn."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Lewins drei Führungsstile",
+    "back": "Autoritär, demokratisch, Laissez-faire."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Management by Objectives",
+    "back": "Führen durch Zielvereinbarung: Ziele werden gemeinsam festgelegt, der Weg bleibt weitgehend beim Mitarbeiter."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Inhalt eines Delegationsgesprächs",
+    "back": "Ziel, Rahmen, Befugnisse und Zeitpunkt der Rückmeldung werden klar vereinbart. Aufgabe, Kompetenz und Verantwortung müssen zusammenpassen."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Herzbergs Zwei-Faktoren-Theorie",
+    "back": "Hygienefaktoren verhindern Unzufriedenheit, Motivatoren wie Anerkennung und Verantwortung fördern Zufriedenheit."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Tuckmans Teamphasen",
+    "back": "Forming, Storming, Norming, Performing."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Brainstorming: Grundregel",
+    "back": "Zuerst viele Ideen sammeln, Bewertung und Kritik erst später."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Metaplan-Technik",
+    "back": "Visualisierungs- und Moderationsmethode mit Karten und Pinnwand, bei der Beiträge gesammelt und geclustert werden."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Harvard-Konzept",
+    "back": "Verhandeln nach Interessen statt Positionen, Mensch und Sache trennen, Optionen entwickeln, objektive Kriterien nutzen."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Anforderungsprofil",
+    "back": "Beschreibt Qualifikationen und Eigenschaften, die ein Stelleninhaber braucht. Grundlage für Ausschreibung und Auswahl."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Assessment-Center",
+    "back": "Auswahlverfahren mit Übungen, Rollenspielen und mehreren Beobachtern, bei dem Verhalten beobachtet wird."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Halo-Effekt",
+    "back": "Ein auffälliges positives Merkmal überstrahlt die Beurteilung anderer Eigenschaften."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Mitbestimmung bei Einstellung (§ 99 BetrVG)",
+    "back": "Der Arbeitgeber muss den Betriebsrat unterrichten und dessen Zustimmung einholen."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Höchstarbeitszeit nach ArbZG",
+    "back": "Acht Stunden werktäglich, verlängerbar auf zehn bei Ausgleich innerhalb von sechs Monaten oder 24 Wochen."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Ruhezeit nach ArbZG",
+    "back": "Mindestens elf Stunden ununterbrochen zwischen zwei Arbeitstagen."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Kongruenzprinzip der Delegation",
+    "back": "Aufgabe, Kompetenz und Verantwortung müssen übereinstimmen."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Eskalationsstufen nach Glasl",
+    "back": "Neun Stufen in drei Phasen. Je höher, desto stärker wird aus Kooperation ein Gegeneinander."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Strategien nach Thomas und Kilmann",
+    "back": "Vermeiden, Nachgeben, Durchsetzen, Kompromiss und Kooperation."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Belbin: Umsetzer",
+    "back": "Teamrolle, die Pläne praktisch, zuverlässig und strukturiert in Handlung überführt."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Probezeit-Kündigungsfrist",
+    "back": "Zwei Wochen nach § 622 BGB, wenn die Probezeit höchstens sechs Monate beträgt."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "SMART-Ziele",
+    "back": "Spezifisch, messbar, attraktiv, realistisch, terminiert."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Situative Führung (Hersey und Blanchard)",
+    "back": "Führungsstil richtet sich nach Reife des Mitarbeiters: unterweisen, überzeugen, partizipieren, delegieren."
+  },
+  {
+    "domain": "kommunikation_fuehrung",
+    "front": "Personalbedarf quantitativ",
+    "back": "Arbeitsmenge mal Zeitbedarf geteilt durch verfügbare Arbeitszeit je Vollzeitkraft."
+  },
+  {
+    "domain": "projekt_zeitmanagement",
+    "front": "Magisches Dreieck des Projektmanagements",
+    "back": "Zeit, Kosten und Qualität (Leistung) hängen zusammen. Ändert man eine Größe, wirkt das auf die anderen."
+  },
+  {
+    "domain": "projekt_zeitmanagement",
+    "front": "Phasen eines Projekts",
+    "back": "Initiierung, Planung, Durchführung (mit Steuerung und Controlling) und Abschluss."
+  },
+  {
+    "domain": "projekt_zeitmanagement",
+    "front": "Netzplan: Anfangs- und Endzeiten",
+    "back": "Frühester Endzeitpunkt gleich FAZ plus Dauer. Spätester Anfangszeitpunkt gleich SEZ minus Dauer. Die Differenz SAZ minus FAZ ist der Gesamtpuffer."
+  },
+  {
+    "domain": "projekt_zeitmanagement",
+    "front": "Projektstrukturplan (PSP)",
+    "back": "Hierarchische Gliederung der Gesamtaufgabe in Teilaufgaben und Arbeitspakete, ohne Zeitbezug."
+  },
+  {
+    "domain": "projekt_zeitmanagement",
+    "front": "Meilenstein",
+    "back": "Ereignis oder Zwischenziel ohne Dauer, an dem Ergebnisse geprüft und freigegeben werden."
+  },
+  {
+    "domain": "projekt_zeitmanagement",
+    "front": "Kritischer Pfad",
+    "back": "Die längste Kette von Vorgängen ohne Puffer. Verzögerungen dort verschieben das Projektende."
+  },
+  {
+    "domain": "projekt_zeitmanagement",
+    "front": "Gesamtpuffer",
+    "back": "Spätester Anfangszeitpunkt minus frühester Anfangszeitpunkt. Zeit, um die ein Vorgang sich verschieben darf."
+  },
+  {
+    "domain": "projekt_zeitmanagement",
+    "front": "Dreipunktschätzung (PERT)",
+    "back": "(optimistisch plus 4 mal wahrscheinlich plus pessimistisch) geteilt durch 6."
+  },
+  {
+    "domain": "projekt_zeitmanagement",
+    "front": "Scrum: Rollen und Ereignisse",
+    "back": "Rollen: Product Owner, Scrum Master, Team. Ereignisse: Sprint, Planning, Daily, Review und Retrospective."
+  },
+  {
+    "domain": "projekt_zeitmanagement",
+    "front": "Kanban und WIP-Limit",
+    "back": "Visuelles Board mit Spalten. Das WIP-Limit begrenzt die Zahl gleichzeitiger Aufgaben und macht Engpässe sichtbar."
+  },
+  {
+    "domain": "projekt_zeitmanagement",
+    "front": "Eisenhower-Prinzip",
+    "back": "Aufgaben nach wichtig und dringend sortieren: selbst erledigen, terminieren, delegieren oder streichen."
+  },
+  {
+    "domain": "projekt_zeitmanagement",
+    "front": "ABC-Analyse und Pareto-Prinzip",
+    "back": "Wenige Positionen (A) bringen den größten Wertanteil, etwa 20 Prozent der Mittel erzeugen rund 80 Prozent des Ergebnisses."
+  },
+  {
+    "domain": "projekt_zeitmanagement",
+    "front": "Change Request",
+    "back": "Formaler Änderungsantrag im Projekt. Auswirkungen auf Termine, Kosten und Qualität werden bewertet, bevor über die Freigabe entschieden wird."
+  },
+  {
+    "domain": "projekt_zeitmanagement",
+    "front": "Risikoerwartungswert",
+    "back": "Eintrittswahrscheinlichkeit mal Schadenshöhe. Er hilft, Risiken zu priorisieren."
+  },
+  {
+    "domain": "projekt_zeitmanagement",
+    "front": "Phasen der Teamentwicklung (Tuckman)",
+    "back": "Forming, Storming, Norming, Performing, später Adjourning (Auflösung)."
+  },
+  {
+    "domain": "projekt_zeitmanagement",
+    "front": "RACI-Matrix",
+    "back": "Rollen je Aufgabe: Responsible (führt aus), Accountable (verantwortet), Consulted (wird gefragt), Informed (wird informiert)."
+  },
+  {
+    "domain": "projekt_zeitmanagement",
+    "front": "Lessons Learned",
+    "back": "Auswertung nach Projektende, was gut lief und was nicht, um künftige Projekte zu verbessern."
+  },
+  {
+    "domain": "ausbildung_arbeitsschutz",
+    "front": "Rechtsgrundlage der dualen Ausbildung",
+    "back": "Das Berufsbildungsgesetz (BBiG) und die jeweilige Ausbildungsordnung des Berufs."
+  },
+  {
+    "domain": "ausbildung_arbeitsschutz",
+    "front": "Probezeit in der Ausbildung",
+    "back": "Mindestens 1 und höchstens 4 Monate. Kündigung beiderseits ohne Frist und Begründung möglich."
+  },
+  {
+    "domain": "ausbildung_arbeitsschutz",
+    "front": "Kündigung nach der Probezeit",
+    "back": "Auszubildende mit 4 Wochen Frist bei Aufgabe oder Berufswechsel. Der Betrieb nur aus wichtigem Grund."
+  },
+  {
+    "domain": "ausbildung_arbeitsschutz",
+    "front": "Nichtbestehen der Abschlussprüfung",
+    "back": "Auf Verlangen verlängert sich die Ausbildung bis zur Wiederholungsprüfung, höchstens um ein Jahr."
+  },
+  {
+    "domain": "ausbildung_arbeitsschutz",
+    "front": "Weiterbeschäftigung nach der Ausbildung",
+    "back": "Ohne Vereinbarung gilt ein unbefristetes Arbeitsverhältnis als begründet."
+  },
+  {
+    "domain": "ausbildung_arbeitsschutz",
+    "front": "Vier Handlungsfelder der AEVO",
+    "back": "Voraussetzungen prüfen und planen, Ausbildung vorbereiten, durchführen, abschließen."
+  },
+  {
+    "domain": "ausbildung_arbeitsschutz",
+    "front": "Ausbildungsrahmenplan",
+    "back": "Bundeseinheitlicher Teil der Ausbildungsordnung, der Inhalte und Zeitrahmen der Ausbildung festlegt."
+  },
+  {
+    "domain": "ausbildung_arbeitsschutz",
+    "front": "Höchstarbeitszeit Jugendlicher",
+    "back": "8 Stunden täglich und 40 Stunden wöchentlich, in der Regel fünf Tage in der Woche (JArbSchG)."
+  },
+  {
+    "domain": "ausbildung_arbeitsschutz",
+    "front": "Pausen Jugendlicher",
+    "back": "30 Minuten bei mehr als 4,5 bis 6 Stunden, 60 Minuten bei mehr als 6 Stunden."
+  },
+  {
+    "domain": "ausbildung_arbeitsschutz",
+    "front": "Mindesturlaub Jugendlicher",
+    "back": "30 Werktage unter 16 Jahre, 27 unter 17, 25 unter 18 Jahre (zu Beginn des Kalenderjahres)."
+  },
+  {
+    "domain": "ausbildung_arbeitsschutz",
+    "front": "Pausen und Ruhezeit nach ArbZG",
+    "back": "30 Minuten bei mehr als 6 Stunden, 45 Minuten bei mehr als 9 Stunden, mindestens 11 Stunden Ruhezeit zwischen zwei Arbeitstagen."
+  },
+  {
+    "domain": "ausbildung_arbeitsschutz",
+    "front": "Gefährdungsbeurteilung",
+    "back": "Systematische Ermittlung der Gefahren am Arbeitsplatz, einschließlich psychischer Belastung, als Grundlage für Schutzmaßnahmen (ArbSchG)."
+  },
+  {
+    "domain": "ausbildung_arbeitsschutz",
+    "front": "STOP-Prinzip",
+    "back": "Rangfolge der Schutzmaßnahmen: Substitution, technisch, organisatorisch, persönlich."
+  },
+  {
+    "domain": "ausbildung_arbeitsschutz",
+    "front": "Unterweisung",
+    "back": "Vor Aufnahme der Tätigkeit und danach mindestens einmal jährlich, schriftlich nachzuweisen."
+  },
+  {
+    "domain": "ausbildung_arbeitsschutz",
+    "front": "Sicherheitsbeauftragte, Ersthelfer, Unfallanzeige",
+    "back": "Sicherheitsbeauftragte ab mehr als 20 Beschäftigten. Ersthelfer 5 Prozent in Verwaltung und Handel, 10 Prozent sonst. Unfallanzeige bei mehr als 3 Tagen Arbeitsunfähigkeit binnen 3 Tagen."
+  }
+]
